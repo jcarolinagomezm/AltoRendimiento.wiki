@@ -17,7 +17,7 @@ El objetivo de este proyecto es probar y realizar metricas y análisis de parale
 
 Se realizará experimentación de la solución openMP para multiplicación de matrices de ColumnasXColumnas y multiplicación de matrices de FilasXFilas(punteros) en diferentes escenarios de pruebas con diferentes baterias de pruebas  para medir el rendimiento.
 
-# Multiplicación de matrices de ColumnasXColumnas y FilasXFilas(punteros) 
+# Multiplicación de matrices de FilasXColumnas (Tradicional) y Multiplicación de matrices de FilasXFilas(Alineación de memoria por puntero) 
 
 ## 1 Escenario: 2 Cores
            - El archivo Otime.c debe ser modificado en la siguiente linea:
