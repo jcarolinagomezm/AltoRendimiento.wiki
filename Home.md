@@ -80,3 +80,6 @@ El proyecto en línea para ver las gráficas de speedUp se encuentra en:
 [Link_Tabulacion_Resultados_SpeedUp_ProyectoColab](https://colab.research.google.com/drive/1WbkL_XiMZ0XBVoCxJSIv_qVWyxMpKQz0?usp=sharing)
 
 
+# Artículo y Análisis de Resultadoe de Laboratorios
+
+[Articulo](https://github.com/jcarolinagomezm/AltoRendimiento/blob/2f532b0d680023f493c0cfd4740e81d27b554f89/Articulo_Analisis_Resultados/Proyecto2_Rendimiento_HPC.pdf)
